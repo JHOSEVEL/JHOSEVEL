@@ -1,36 +1,27 @@
-### olà eu sou josevel👋
-[![linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white
-)](https://www.linkedin.com/in/josevel-silva-4863301b0)
-[![portifolio](https://img.shields.io/website-up-down-green-red/http/monip.org.svg
-)](https://josevel-portifolip.netlify.app/)
+# Olá, eu sou o Josevel Silva 👋
 
+**QA Funcional & QA Automation | Analista SOC N1 | Hacking Ético**
 
-![jhosevel GitHub stats](https://github-readme-stats.vercel.app/api?username=jhosevel&show_icons=true&theme=radical)
+Atuo unindo **qualidade de software** e **segurança da informação**: dos testes funcionais e automação E2E ao monitoramento de ameaças (SOC N1) e testes de invasão éticos.
 
-## tecnologias que eu uso
-<div style="display:inline_block"><br/>
-    <img aling="center" alt="html5" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-    <img aling="center" alt="html5" src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-    <img aling="center" alt="html5" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-    <img aling="center" alt="html5" src="https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white"/>
-    <img aling="center" alt="html5" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-    <img aling="center" alt="html5" src="https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white"/>
-    <img aling="center" alt="html5" src="https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white"/>
-    <img aling="center" alt="html5" src="https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white"/>
-</div>
+### Áreas de Foco
+- **QA Funcional:** planejamento de testes, cenários/casos de teste, testes exploratórios e reporte de bugs.
+- **QA Automation:** automação de testes web e validação de fluxos com **Python** e **Playwright**.
+- **Analista SOC N1:** monitoramento, triagem de alertas, análise de logs e resposta inicial a incidentes.
+- **Hacking Ético:** estudos práticos de segurança ofensiva, reconhecimento e vulnerabilidades em aplicações web/API.
 
-Apaixonado pelo mundo da tecnologias, pois sei a importância dos problemas que a tecnologia ajuda a resolver, amo IA quero muito me tornar um expecialista na area.
+### Tecnologias e Ferramentas
+- **Linguagens & Web:** Python, TypeScript, JavaScript, HTML5, CSS3, SQL (MySQL)
+- **QA & Automação:** Playwright, Testes Funcionais, Casos de Teste, Testes de Login/E-commerce
+- **Cybersecurity:** Estudos de SOC N1, Blue Team, Hacking Ético, Segurança Web
 
+### Projetos em Destaque
+- [QA-Portifolio-Josevel](https://github.com/JHOSEVEL/QA-Portifolio-Josevel) — Portfólio de QA com práticas de teste de software.
+- [automa-ao_playwright_python](https://github.com/JHOSEVEL/automa-ao_playwright_python) — Automação E2E com Playwright e Python.
+- [Portifolio_Josevel-2026](https://github.com/JHOSEVEL/Portifolio_Josevel-2026) — Portfólio QA Tester & Pentester Júnior.
+- [cyber-on](https://github.com/JHOSEVEL/cyber-on) — Estudos práticos de cibersegurança.
+- [PROJETO-LUMIA-TECH](https://github.com/JHOSEVEL/PROJETO-LUMIA-TECH) — Case de QA focado em e-commerce.
+- [Automa-o-login](https://github.com/JHOSEVEL/Automa-o-login) — Automação de testes de login em Python.
 
-### tecnologias que estou aprendendo
-
-<div style="display:inline_block"><br/>
-    <img aling="center" alt="html5" src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white"/>
-    <img aling="center" alt="html5" src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white"/>
-    <img aling="center" alt="html5" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-    <img aling="center" alt="html5" src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-    <img aling="center" alt="html5" src="https://img.shields.io/badge/Amazon_AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white"/>
-    <img aling="center" alt="html5" src="https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white"/>
-</div>
-
-
+### Contato
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/josevel-silva-4863301b0)
